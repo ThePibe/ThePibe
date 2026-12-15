@@ -1,26 +1,35 @@
 # Andrés Felipe Cardona-Mendoza
 
-**Applied AI Scientist · Biomedical Imaging & Machine Learning**  
+**Applied AI Scientist · PhD Candidate in Computer Engineering, University of Salamanca (USAL)**
+
 Bogotá, Colombia · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/) · [ORCID](https://orcid.org/0000-0002-6697-5471) · [Publications](https://produccioncientifica.usal.es/investigadores/990246/publicaciones?lang=en)
 
-I’m a biomedical researcher and educator working on AI for cervical cytology and computational pathology. I co-founded [SavIA Lab](https://github.com/SavIA-Lab) at Universidad El Bosque and am a PhD candidate in Computer Engineering at the University of Salamanca.
+I build software and machine learning pipelines for medical imaging, with a focus on computer vision, whole-slide imaging (WSI) and multiple instance learning (MIL). My doctoral research investigates how well foundation models capture cell morphology in cervical cytology.
 
-My research focuses on whole-slide imaging (WSI), multiple instance learning (MIL) and model evaluation. **When an encoder groups image patches together, how much of that similarity comes from cell morphology and how much comes from the slide they share?**
+I co-founded [SavIA Lab](https://github.com/SavIA-Lab) at Universidad El Bosque. My training in biomedical sciences and immunology informs how I design datasets, define prediction tasks and evaluate models with clinical collaborators.
 
-## Selected work
+## Selected projects
 
-| Project | My contribution |
-| --- | --- |
-| [PatologIA 3D](https://github.com/SavIA-Lab/project-patologia-ia) | I designed and led development of a bilingual interactive lab where learners explore how image quality, sampling and decision thresholds affect a simulated workflow. [Try it in English](https://savia-lab.github.io/project-patologia-ia/?lang=en) · [Español](https://savia-lab.github.io/project-patologia-ia/?lang=es) |
-| [Cervical cytology dataset](https://doi.org/10.71636/G7S3-1N94) | I’m the first author of a dataset of expert-reviewed image patches from conventional Pap smears in Colombia. The workflow combines manual annotation in QuPath, automated extraction and expert review. |
-| [Cell detection with YOLO11](https://doi.org/10.3390/app16094464) | I contributed to study design, methodology, data curation, formal analysis and validation. We compared four training strategies across 11,661 patches containing 15,654 annotated cells. |
+### [SavIA for QuPath](https://github.com/SavIA-Lab/savia-qupath-catalog) · Object detection datasets from whole-slide images
 
-## Why we split the data by patient
+I created SavIA for QuPath to turn slide annotations into object detection datasets. I designed the export workflow and wrote the Groovy code that groups annotations, extracts patches and converts bounding boxes to normalized YOLO coordinates. Santiago Lugo integrated my implementation into a native QuPath extension during his internship.
 
-A single slide can yield thousands of patches. If samples from the same patient appear in both training and testing, a model can exploit similarities specific to that patient. In our [YOLO11 study](https://www.mdpi.com/2076-3417/16/9/4464), we kept each patient in a single partition. The results describe cell detection in patches. Evaluating whole slides from other institutions is a separate research question.
+The extension supports custom project classes and a 34-class cervical cytology preset. It keeps class IDs consistent across slides and generates visual previews so teams can inspect labels before training.
 
-## Teaching and collaboration
+[Installation guide](https://github.com/SavIA-Lab/savia-qupath-catalog#installation) · [Source code](https://github.com/SavIA-Lab/int-software-qupath-extension) · [Export engine](https://github.com/SavIA-Lab/int-software-qupath-extension/blob/main/src/main/groovy/qupath/ext/savia/ExportEngine.groovy) · [Releases](https://github.com/SavIA-Lab/int-software-qupath-extension/releases)
 
-I teach machine learning and deep learning, mentor student researchers and build interactive tools for exploring AI in digital pathology.
+### [Cervical cell detection with YOLO11](https://doi.org/10.3390/app16094464)
 
-I’m interested in senior applied science and technical leadership opportunities in healthcare AI, particularly in medical imaging and model evaluation. [Connect with me on LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/).
+I contributed to study design, data curation, analysis and validation. We compared four training strategies on 11,661 image patches with 15,654 annotated cells, keeping each patient in a single data partition.
+
+I’m also the first author of the [associated cervical cytology dataset](https://doi.org/10.71636/G7S3-1N94), which includes expert-reviewed image patches from conventional Pap smears in Colombia.
+
+### [PatologIA 3D](https://github.com/SavIA-Lab/project-patologia-ia) · Interactive imaging simulator
+
+I designed and led development of a browser-based simulator that lets users explore how image quality, patch sampling and decision thresholds affect a digital pathology workflow. It runs on synthetic data.
+
+[Launch the simulator](https://savia-lab.github.io/project-patologia-ia/?lang=en) · [Source code](https://github.com/SavIA-Lab/project-patologia-ia)
+
+---
+
+Open to senior applied science and technical leadership roles in healthcare AI. [Contact me on LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/).
