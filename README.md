@@ -10,25 +10,12 @@ I co-founded [SavIA Lab](https://github.com/SavIA-Lab) at Universidad El Bosque.
 
 ## Selected projects
 
-### [SavIA for QuPath](https://github.com/SavIA-Lab/savia-qupath-catalog) · Object detection datasets from whole-slide images
-
-I created SavIA for QuPath to turn slide annotations into object detection datasets. I designed the export workflow and wrote the Groovy code that groups annotations, extracts patches and converts bounding boxes to normalized YOLO coordinates. Santiago Lugo integrated my implementation into a native QuPath extension during his internship.
-
-The extension supports custom project classes and a 34-class cervical cytology preset. It keeps class IDs consistent across slides and generates visual previews so teams can inspect labels before training.
-
-[Installation guide](https://github.com/SavIA-Lab/savia-qupath-catalog#installation) · [Source code](https://github.com/SavIA-Lab/int-software-qupath-extension) · [Export engine](https://github.com/SavIA-Lab/int-software-qupath-extension/blob/main/src/main/groovy/qupath/ext/savia/ExportEngine.groovy) · [Releases](https://github.com/SavIA-Lab/int-software-qupath-extension/releases)
-
-### [Cervical cell detection with YOLO11](https://doi.org/10.3390/app16094464)
-
-I contributed to study design, data curation, analysis and validation. We compared four training strategies on 11,661 image patches with 15,654 annotated cells, keeping each patient in a single data partition.
-
-I’m also the first author of the [associated cervical cytology dataset](https://doi.org/10.71636/G7S3-1N94), which includes expert-reviewed image patches from conventional Pap smears in Colombia.
-
-### [PatologIA 3D](https://github.com/SavIA-Lab/project-patologia-ia) · Interactive imaging simulator
-
-I designed and led development of a browser-based simulator that lets users explore how image quality, patch sampling and decision thresholds affect a digital pathology workflow. It runs on synthetic data.
-
-[Launch the simulator](https://savia-lab.github.io/project-patologia-ia/?lang=en) · [Source code](https://github.com/SavIA-Lab/project-patologia-ia)
+| Project | My contribution |
+| --- | --- |
+| **[SavIA for QuPath](https://github.com/SavIA-Lab/savia-qupath-catalog)** | I created SavIA for QuPath and wrote the Groovy code that turns whole-slide annotations into **YOLO object detection datasets**. I designed the patch extraction, annotation grouping and bounding box conversion algorithms. Santiago Lugo integrated my implementation into a native QuPath extension during his internship. <br><br> [Install](https://github.com/SavIA-Lab/savia-qupath-catalog#installation) · [Source code](https://github.com/SavIA-Lab/int-software-qupath-extension) · [Export engine](https://github.com/SavIA-Lab/int-software-qupath-extension/blob/main/src/main/groovy/qupath/ext/savia/ExportEngine.groovy) · [Releases](https://github.com/SavIA-Lab/int-software-qupath-extension/releases) |
+| **[Cell detection with YOLO11](https://doi.org/10.3390/app16094464)** | I contributed to study design, data curation, analysis and validation. We compared four training strategies on 11,661 patches with 15,654 annotated cells using patient-level splits. |
+| **[Cervical cytology dataset](https://doi.org/10.71636/G7S3-1N94)** | I’m the first author of a dataset of expert-reviewed image patches from conventional Pap smears in Colombia. The workflow combines QuPath annotation, automated patch extraction and expert review. |
+| **[PatologIA 3D](https://github.com/SavIA-Lab/project-patologia-ia)** | I designed and led development of a browser-based simulator that uses synthetic data to explore image quality, patch sampling and decision thresholds in digital pathology. [Launch the simulator](https://savia-lab.github.io/project-patologia-ia/?lang=en) |
 
 ---
 
