@@ -20,4 +20,4 @@ I co-founded SavIA Lab [SavIA Lab](https://github.com/SavIA-Lab), an AI and canc
 
 ---
 
-Open to senior applied science and technical leadership roles in healthcare AI. [Contact me on LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/).
+[Contact me on LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/).
