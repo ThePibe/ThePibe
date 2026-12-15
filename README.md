@@ -4,7 +4,10 @@
 
 Bogotá, Colombia · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-cardona-mendoza-b44a1b180/) · [ORCID](https://orcid.org/0000-0002-6697-5471) · [Publications](https://produccioncientifica.usal.es/investigadores/990246/publicaciones?lang=en)
 
-I build software and machine learning pipelines for medical imaging, with a focus on computer vision, whole-slide imaging (WSI) and multiple instance learning (MIL). My doctoral research investigates how well foundation models capture cell morphology in cervical cytology.
+PhD candidate in Computer Engineering with a focus on in AI and Health Data Science at the University of Salamanca, building an automated reading system for cervical cancer using Whole Slide Image (WSI) analysis and deep learning.
+My core value is domain fluency in both worlds: I have 10+ years of hands-on experience in biomedical research, combined with applied skills in computer vision, multiple instance learning (MIL), and AI pipeline development. This dual expertise gives me an unusually sharp ability to formulate clinically grounded AI problems, translate biological complexity into model design decisions, and bridge the gap between wet-lab scientists and ML engineering teams**—**a combination that is increasingly critical in health AI, yet still rare in practice
+
+I co-founded SavIA Lab, an AI and cancer research laboratory at Universidad El Bosque, where I lead computational pathology projects at the intersection of oncology and machine learning. I am affiliated with the Cellular and Molecular Immunology Research Group (INMUBO) and have led or co-led more than 8 funded research projects across immunology, virology, and AI-assisted diagnostics.
 
 I co-founded [SavIA Lab](https://github.com/SavIA-Lab) at Universidad El Bosque. My training in biomedical sciences and immunology informs how I design datasets, define prediction tasks and evaluate models with clinical collaborators.
 
