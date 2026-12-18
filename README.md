@@ -7,7 +7,7 @@ Bogotá, Colombia · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-c
 PhD candidate in Computer Engineering with a focus on in AI and Health Data Science at the University of Salamanca, building an automated reading system for cervical cancer using Whole Slide Image (WSI) analysis and deep learning.
 My core value is domain fluency in both worlds: I have 10+ years of hands-on experience in biomedical research, combined with applied skills in computer vision, multiple instance learning (MIL), and AI pipeline development. This dual expertise gives me an unusually sharp ability to formulate clinically grounded AI problems, translate biological complexity into model design decisions, and bridge the gap between wet-lab scientists and ML engineering teams, a combination that is increasingly critical in health AI, yet still rare in practice
 
-I co-founded SavIA Lab [SavIA Lab](https://github.com/SavIA-Lab), an AI and cancer research laboratory at Universidad El Bosque, where I work on projects at the intersection of oncology and machine learning. 
+I co-founded  [SavIA Lab](https://github.com/SavIA-Lab), an AI and cancer research laboratory at Universidad El Bosque, where I work on projects at the intersection of oncology and machine learning. 
 
 ## Selected projects
 
